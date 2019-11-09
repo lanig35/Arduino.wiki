@@ -21,3 +21,4 @@
 ***
 ### JQ
 * supprimer les guillemets: `jq -r`
+* sélectionner des items dans un tableau: jq -C '.[].fields | select (.country=="France")'
