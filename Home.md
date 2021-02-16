@@ -1,3 +1,6 @@
+### Configuration CLI
+arduino_data: C:\Users\blanc\AppData\Local\Arduino15\arduino-cli.yaml
+
 ### Arduino CLI
 `$ arduino-cli core update-index` - permet de mettre à jour la base des cartes  
 
